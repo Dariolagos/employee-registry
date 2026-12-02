@@ -1,4 +1,4 @@
-package se.iths.dario.employeeregister.model;
+package se.iths.dario.employeeregister;
 
 import se.iths.dario.employeeregister.model.Anstalld;
 import se.iths.dario.employeeregister.model.Avdelning;

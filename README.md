@@ -11,7 +11,8 @@ Databasen personalregister är uppdelad i tre tabeller för att undvika dubbel l
 * **`passerkort`** – Lagrar kortnummer (`UNIQUE`) och utfärdandedatum. Kopplas till `anstalld` via `anstalld_id` som har både `FOREIGN KEY` och `UNIQUE`. Detta skapar en **1:1-relation** där en anställd högst kan ha ett passerkort, men inte behöver ha något.
 
 ### ER-diagram
-![ER-diagram över personalregister](images/diagram.png)
+
+![ER-diagram över personalregister](diagram.png)
 
 ---
 
@@ -20,12 +21,12 @@ Databasen personalregister är uppdelad i tre tabeller för att undvika dubbel l
 ### INNER JOIN – Anställda och deras avdelning
 Hämtar samtliga anställda tillsammans med namnet på den avdelning de tillhör. Avdelningar utan anställda (t.ex. Marknad) visas inte eftersom `INNER JOIN` kräver matchning i båda tabellerna.
 
-![Resultat av INNER JOIN](images/inner_join.png)
+![Resultat av INNER JOIN](C:\Users\dario\Pictures\inner_join.png)
 
 ### LEFT JOIN – Alla avdelningar och eventuella anställda
 Utgår från `avdelning` och hämtar tillhörande anställda. Eftersom `LEFT JOIN` används finns alla avdelningar kvar i resultatet – även **Marknad**, som saknar anställda och därför får `<null>` i kolumnerna för för- och efternamn.
 
-![Resultat av LEFT JOIN](images/left_join.png)
+![Resultat av LEFT JOIN](C:\Users\dario\Pictures\left_join.png)
 
 ---
 
@@ -43,7 +44,8 @@ I stället för att lagra främmande nycklar som heltal (`int`), använder Java-
 * **1:1 (`Anstalld` $\rightarrow$ `Passerkort`):** `Anstalld` har ett valfritt fält `private Passerkort passerkort;` som tilldelas via `setPasserkort(...)` och kan vara `null` om den anställde saknar kort.
 
 ### Utskrift från programmet
-![Utskrift från Java-programmet](images/java_output.png)
+
+![Utskrift från Java-programmet](C:\Users\dario\Pictures\java_output.png)
 
 ---
 
