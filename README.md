@@ -21,12 +21,12 @@ Databasen personalregister är uppdelad i tre tabeller för att undvika dubbel l
 ### INNER JOIN – Anställda och deras avdelning
 Hämtar samtliga anställda tillsammans med namnet på den avdelning de tillhör. Avdelningar utan anställda (t.ex. Marknad) visas inte eftersom `INNER JOIN` kräver matchning i båda tabellerna.
 
-![Resultat av INNER JOIN](C:\Users\dario\Pictures\inner_join.png)
+![Resultat av INNER JOIN](inner_join.png)
 
 ### LEFT JOIN – Alla avdelningar och eventuella anställda
 Utgår från `avdelning` och hämtar tillhörande anställda. Eftersom `LEFT JOIN` används finns alla avdelningar kvar i resultatet – även **Marknad**, som saknar anställda och därför får `<null>` i kolumnerna för för- och efternamn.
 
-![Resultat av LEFT JOIN](C:\Users\dario\Pictures\left_join.png)
+![Resultat av LEFT JOIN](left_join.png)
 
 ---
 
@@ -45,7 +45,7 @@ I stället för att lagra främmande nycklar som heltal (`int`), använder Java-
 
 ### Utskrift från programmet
 
-![Utskrift från Java-programmet](C:\Users\dario\Pictures\java_output.png)
+![Utskrift från Java-programmet](java_output.png)
 
 ---
 
